@@ -1,0 +1,1 @@
+export const Base_url = "https://newsapi.org/v2/top-headlines?country=us&category=business&apiKey=c9746ae045f0493fbe7126418a0eb6de"
